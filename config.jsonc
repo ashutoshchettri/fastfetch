@@ -1,0 +1,57 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "source": "~/.config/fastfetch/ascii/arch.txt",
+        "padding": {
+            "top": 1,
+            "right": 6
+        }
+    },
+    "display": {
+        "separator": " : ",
+        "color": "magenta"
+    },
+    "modules": [
+    "break",
+        {
+            "type": "custom",
+            "format": "zenith@hive"
+        },
+        {
+            "type": "custom",
+            "format": "┌───────────────────────────────┐"
+        },
+        {
+            "type": "os",
+            "key": "OS"
+        },
+        {
+            "type": "kernel",
+            "key": "Kernel"
+        },
+        {
+            "type": "wm",
+            "key": "WM"
+        },
+        {
+            "type": "shell",
+            "key": "Shell"
+        },
+        {
+            "type": "uptime",
+            "key": "Uptime"
+        },
+        {
+            "type": "cpu",
+            "key": "CPU"
+        },
+        {
+            "type": "custom",
+            "format": "└───────────────────────────────┘"
+        },
+        {
+            "type": "custom",
+            "format": "   Z   E   N   I   T   H   天頂"
+        },
+    ]
+}
